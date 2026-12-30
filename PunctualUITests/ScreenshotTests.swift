@@ -5,7 +5,7 @@ import XCTest
 /// from the .xcresult bundle.
 ///
 /// Language: English by default. For another one, run with
-/// `TEST_RUNNER_SCREENSHOT_LANG=ja xcodebuild test ...` (ja, de, fr, es, pt-BR,
+/// `TEST_RUNNER_SCREENSHOT_LANG=ja xcodebuild test ...` (ja, de, fr, es, pt-BR, ko, zh-Hant, it, pt-PT,
 /// or es-MX for the Latin American es-419; xcodebuild hands
 /// TEST_RUNNER_-prefixed variables to the test process without the prefix).
 final class ScreenshotTests: XCTestCase {
@@ -16,6 +16,7 @@ final class ScreenshotTests: XCTestCase {
     private static let locales: [String: (language: String, locale: String)] = [
         "en": ("en", "en_US"), "ja": ("ja", "ja_JP"), "de": ("de", "de_DE"), "fr": ("fr", "fr_FR"),
         "es": ("es", "es_ES"), "es-MX": ("es-MX", "es_MX"), "pt-BR": ("pt-BR", "pt_BR"),
+        "ko": ("ko", "ko_KR"), "zh-Hant": ("zh-Hant", "zh_TW"), "it": ("it", "it_IT"), "pt-PT": ("pt-PT", "pt_PT"),
     ]
 
     /// Button labels the test taps, per language (they must match the catalog).
@@ -40,6 +41,10 @@ final class ScreenshotTests: XCTestCase {
         "pt-BR": ["Add alarm": "Adicionar alarme", "Cancel": "Cancelar", "Settings": "Ajustes",
                   "Upgrade to Pro": "Obter o Pro", "Close": "Fechar", "Done": "OK", "Details": "Detalhes",
                   "Skip %@": "Pular %@"],
+        "ko": ["Add alarm": "알람 추가", "Cancel": "취소", "Settings": "설정", "Upgrade to Pro": "Pro로 업그레이드", "Close": "닫기", "Done": "완료", "Details": "세부사항", "Skip %@": "%@ 건너뛰기"],
+        "zh-Hant": ["Add alarm": "加入鬧鐘", "Cancel": "取消", "Settings": "設定", "Upgrade to Pro": "升級至Pro", "Close": "關閉", "Done": "完成", "Details": "詳細資訊", "Skip %@": "略過%@"],
+        "it": ["Add alarm": "Aggiungi sveglia", "Cancel": "Annulla", "Settings": "Impostazioni", "Upgrade to Pro": "Passa a Pro", "Close": "Chiudi", "Done": "Fine", "Details": "Dettagli", "Skip %@": "Salta %@"],
+        "pt-PT": ["Add alarm": "Adicionar alarme", "Cancel": "Cancelar", "Settings": "Definições", "Upgrade to Pro": "Obter o Pro", "Close": "Fechar", "Done": "OK", "Details": "Detalhes", "Skip %@": "Ignorar %@"],
     ]
 
     private func t(_ english: String) -> String { Self.labels[Self.lang]?[english] ?? english }

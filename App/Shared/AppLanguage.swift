@@ -13,7 +13,7 @@ import Foundation
 enum AppLanguage {
     /// The localizations Punctual ships, English first: it is the one used when
     /// none of the phone's languages is among them.
-    static let supported = ["en", "ja", "de", "fr", "es", "es-419", "pt-BR"]
+    static let supported = ["en", "ja", "de", "fr", "es", "es-419", "pt-BR", "pt-PT", "it", "ko", "zh-Hant"]
 
     /// Each language in its own name, as the picker lists it.
     static func name(_ code: String) -> String {
@@ -24,6 +24,10 @@ enum AppLanguage {
         case "es": "Español (España)"
         case "es-419": "Español (Latinoamérica)"
         case "pt-BR": "Português (Brasil)"
+        case "pt-PT": "Português (Portugal)"
+        case "it": "Italiano"
+        case "ko": "한국어"
+        case "zh-Hant": "繁體中文"
         default: "English"
         }
     }

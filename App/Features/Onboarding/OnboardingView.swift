@@ -17,16 +17,25 @@ struct OnboardingView: View {
 
     var body: some View {
         VStack(spacing: 28) {
-            Spacer()
-            switch step {
-            case .alarms: alarmsStep
-            case .headsUp: headsUpStep
+            // Centered while it fits; scrolls on a small iPhone or with larger
+            // text, where a plain stack cut the words off with "…". The buttons
+            // stay outside, always in reach.
+            ViewThatFits(in: .vertical) {
+                stepContent.frame(maxHeight: .infinity)
+                ScrollView { stepContent }
             }
-            Spacer()
             controls
         }
         .padding()
         .animation(.snappy, value: step == .headsUp)
+    }
+
+    @ViewBuilder
+    private var stepContent: some View {
+        switch step {
+        case .alarms: alarmsStep
+        case .headsUp: headsUpStep
+        }
     }
 
     // MARK: Step 1 — the value pitch + the required alarm permission
@@ -76,16 +85,34 @@ struct OnboardingView: View {
             .padding()
             .punctualCard()
 
-            // The reliability warning belongs HERE, not only in Settings and the
-            // Terms: this is the one screen every user passes through, before
-            // they have trusted a single alarm. Someone who never opens Settings
-            // should still have been told once, plainly, on their way in.
-            Label("No alarm app can guarantee a ring - iOS decides. For anything you can't afford to miss, set a second alarm too.",
-                  systemImage: "exclamationmark.shield")
-                .font(.footnote)
-                .foregroundStyle(.secondary)
-                .multilineTextAlignment(.leading)
+            VStack(alignment: .leading, spacing: 16) {
+                // iOS asks about Live Activities by itself, on the Lock Screen,
+                // and an app can't bring that question in here. So say it's
+                // coming. Never say how to answer it (5.1.1(iv), see the buttons
+                // below).
+                footnote("Open Punctual in the last hour before an alarm and the countdown shows on your Lock Screen too. The first time, your iPhone asks there if you want to see it.",
+                         icon: "lock.iphone")
+
+                // The reliability warning belongs HERE, not only in Settings and
+                // the Terms: this is the one screen every user passes through,
+                // before they have trusted a single alarm. Someone who never
+                // opens Settings should still have been told once, plainly, on
+                // their way in.
+                footnote("No alarm app can guarantee a ring - iOS decides. For anything you can't afford to miss, set a second alarm too.",
+                         icon: "exclamationmark.shield")
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
         }
+    }
+
+    private func footnote(_ text: LocalizedStringKey, icon: String) -> some View {
+        HStack(alignment: .firstTextBaseline, spacing: 10) {
+            Image(systemName: icon).frame(width: 20)
+            Text(text)
+        }
+        .font(.footnote)
+        .foregroundStyle(.secondary)
+        .accessibilityElement(children: .combine)
     }
 
     // MARK: Controls
@@ -168,6 +195,8 @@ struct FeatureRow: View {
                 Text(title).font(.headline)
                 Text(detail).font(.subheadline).foregroundStyle(.secondary)
             }
+            // Always as many lines as it needs, never "…".
+            .fixedSize(horizontal: false, vertical: true)
             Spacer()
         }
     }

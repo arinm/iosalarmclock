@@ -97,7 +97,15 @@ struct SettingsView: View {
                 Section("Permissions") {
                     permissionRow("Alarms (AlarmKit)", state: permissions.alarmKitState)
                     permissionRow("Heads-up notifications", state: permissions.notificationState)
-                    if permissions.alarmKitState == .denied || permissions.notificationState == .denied,
+                    // Only when it's off: iOS asks on the Lock Screen, so someone who
+                    // declined there has no other way to learn why the card is gone.
+                    if !permissions.lockScreenCardAllowed {
+                        permissionRow("Lock Screen countdown", state: .denied)
+                        Text("To show it again, turn on Live Activities for Punctual in iOS Settings.")
+                            .font(.footnote).foregroundStyle(.secondary)
+                    }
+                    if permissions.alarmKitState == .denied || permissions.notificationState == .denied
+                        || !permissions.lockScreenCardAllowed,
                        let url = URL(string: UIApplication.openSettingsURLString) {
                         Link("Open iOS Settings", destination: url)
                     }

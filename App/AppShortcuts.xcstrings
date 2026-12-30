@@ -54,6 +54,16 @@
             ]
           }
         },
+        "it" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Salta la mia prossima sveglia con ${applicationName}",
+              "Salta la sveglia di oggi con ${applicationName}",
+              "${applicationName} salta oggi"
+            ]
+          }
+        },
         "ja" : {
           "stringSet" : {
             "state" : "translated",
@@ -64,6 +74,16 @@
             ]
           }
         },
+        "ko" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName}에서 다음 알람 건너뛰어 줘",
+              "${applicationName}에서 오늘 알람 건너뛰어 줘",
+              "${applicationName} 오늘 건너뛰기"
+            ]
+          }
+        },
         "pt-BR" : {
           "stringSet" : {
             "state" : "translated",
@@ -71,6 +91,26 @@
               "Pular meu próximo alarme no ${applicationName}",
               "Pular o alarme de hoje no ${applicationName}",
               "Pular hoje com o ${applicationName}"
+            ]
+          }
+        },
+        "pt-PT" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Ignorar o meu próximo alarme no ${applicationName}",
+              "Ignorar o alarme de hoje no ${applicationName}",
+              "Ignorar hoje no ${applicationName}"
+            ]
+          }
+        },
+        "zh-Hant" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "用${applicationName}略過下一個鬧鐘",
+              "用${applicationName}略過今天的鬧鐘",
+              "${applicationName}略過今天"
             ]
           }
         }

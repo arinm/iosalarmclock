@@ -35,13 +35,37 @@
             "value" : "Punctual"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punctual"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Punctual"
           }
         },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punctual"
+          }
+        },
         "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punctual"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punctual"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Punctual"
@@ -83,13 +107,37 @@
             "value" : "Punctual"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punctual"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Punctual"
           }
         },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punctual"
+          }
+        },
         "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punctual"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punctual"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Punctual"
@@ -131,16 +179,40 @@
             "value" : "Punctual utilise des alarmes qui sonnent même en mode silencieux et avec un mode Concentration activé, pour que vous ne vous leviez jamais trop tard."
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punctual usa sveglie che suonano anche in modalità Silenzioso e durante una full immersion, così non dormi mai troppo."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Punctualは、消音モードや集中モード中でも鳴るアラームを使って、寝坊を防ぎます。"
           }
         },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punctual은 늦잠을 자지 않도록 무음 모드와 집중 모드에서도 울리는 알람을 사용해요."
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "O Punctual usa alarmes que tocam mesmo no modo silencioso e com um Foco ativado, para você nunca perder a hora."
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O Punctual usa alarmes que tocam mesmo no modo sem som e com um modo de concentração, para nunca se deixar dormir."
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punctual使用在靜音模式和專注模式下也會響鈴的鬧鐘，讓你不再睡過頭。"
           }
         }
       }
@@ -179,16 +251,40 @@
             "value" : "Punctual lit votre calendrier pour ignorer automatiquement les alarmes les jours comportant des événements sur toute la journée (jours fériés, vacances)."
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punctual legge il tuo calendario per saltare in automatico le sveglie nei giorni con eventi di tutto il giorno (festivi, ferie)."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "終日の予定（祝日や休暇など）がある日のアラームを自動でスキップするために、カレンダーを読み取ります。"
           }
         },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punctual은 종일 일정(공휴일, 휴가)이 있는 날의 알람을 자동으로 건너뛰기 위해 캘린더를 읽어요."
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "O Punctual lê seu calendário para pular alarmes automaticamente em dias com eventos de dia inteiro (feriados, férias)."
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O Punctual lê o seu calendário para ignorar automaticamente os alarmes em dias com eventos de dia inteiro (feriados, férias)."
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punctual會讀取你的行事曆，在有整天行程（節日、休假）的日子自動略過鬧鐘。"
           }
         }
       }

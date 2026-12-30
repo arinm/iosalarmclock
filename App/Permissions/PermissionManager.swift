@@ -1,3 +1,4 @@
+import ActivityKit
 import Foundation
 import UserNotifications
 
@@ -10,6 +11,10 @@ final class PermissionManager {
 
     private(set) var alarmKitState: State = .notDetermined
     private(set) var notificationState: State = .notDetermined
+    /// False once the person has declined, or switched off, Live Activities for
+    /// Punctual. iOS asks by itself, on the Lock Screen under the first card: an
+    /// app can't ask, only read the answer.
+    private(set) var lockScreenCardAllowed = true
     /// False until the first `refresh()` completes, so the UI doesn't flash the
     /// onboarding screen before we know the real permission state.
     private(set) var hasResolved = false
@@ -35,6 +40,8 @@ final class PermissionManager {
             return
         }
         #endif
+        lockScreenCardAllowed = ActivityAuthorizationInfo().areActivitiesEnabled
+
         switch await alarmKit.authorizationState() {
         case .authorized: alarmKitState = .authorized
         case .denied: alarmKitState = .denied

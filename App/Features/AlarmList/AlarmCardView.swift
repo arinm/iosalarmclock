@@ -25,6 +25,7 @@ struct AlarmCardView: View {
                         .font(.system(size: min(timeSize, 64), weight: .semibold, design: .rounded))
                         .monospacedDigit()
                         .lineLimit(1).minimumScaleFactor(0.6)
+                        .fixedSize(horizontal: false, vertical: true)
                         .foregroundStyle(alarm.isEnabled ? .primary : .secondary)
                     if !alarm.label.isEmpty {
                         Text(alarm.label).font(.subheadline).foregroundStyle(.secondary)
