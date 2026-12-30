@@ -1,4 +1,4 @@
-"""Latin-script captions for the designed Slices: de, fr, es-ES, es-MX, pt-BR (en = self-test).
+"""Latin-script captions for the designed Slices: de, fr, es-ES, es-MX, pt-BR, it, pt-PT (en = self-test).
 Run in the working folder of phones.py, text.py and erase.py, after them:
     SLICE_LANG=de python3 latin_text.py         # pano-de-final.png (+ -small) in the working folder
     SLICE_LANG=de python3 latin_text.py save    # also the store files, in app-store-screenshots/by-country/<lang ...>/;
@@ -47,7 +47,19 @@ C={'en':{1:(["Skip today.","Never forget","tomorrow."],["The alarm that tells yo
          4:(["Configure","em segundos"],[]),
          5:(["Temas, ícones do app","e padrões,","do seu jeito."],[]),
          6:(["Um toque pula","hoje ou","amanhã."],[]),
-         7:(["Passe para o Pro","quando quiser"],["Pausa nas férias, grupos de alarmes,","alertas prévios personalizados,","temas e seus próprios sons."])}}
+         7:(["Passe para o Pro","quando quiser"],["Pausa nas férias, grupos de alarmes,","alertas prévios personalizados,","temas e seus próprios sons."])},
+   'it':{1:(["Salta oggi.","Domani suona","come sempre."],["La sveglia che ti avvisa","prima di suonare."]),
+         3:(["Sai sempre","quando suona"],["Conto alla rovescia","su ogni sveglia.","“Suona tra 6"+NB+"h 47"+NB+"min”,","sempre aggiornato."]),
+         4:(["Pronta in un lampo"],[]),
+         5:(["Temi, icone e","impostazioni","a modo tuo."],[]),
+         6:(["Un tocco salta","oggi o domani."],[]),
+         7:(["Passa a Pro","quando vuoi"],["Pausa ferie, gruppi,","preavvisi su misura, temi","e i tuoi suoni."])},
+   'pt-PT':{1:(["Ignore hoje,","sem esquecer","amanhã."],["O alarme que avisa","antes de tocar."]),
+         3:(["Saiba sempre","quando toca"],["Contagem decrescente","em cada alarme.","“Toca daqui a 6h 47m”,","em tempo real."]),
+         4:(["Pronto em segundos"],[]),
+         5:(["Temas, ícones","e predefinições","à sua maneira."],[]),
+         6:(["Um toque ignora","hoje ou amanhã."],[]),
+         7:(["Passe ao Pro","quando quiser"],["Pausa de férias, grupos,","pré-alertas à sua medida,","temas e os seus sons."])}}
 C['es-MX']={**C['es-ES'],3:(["Siempre sabrás","cuándo suena"],["Una cuenta regresiva en vivo","en cada alarma.","“Suena en 6h 47m”","se actualiza en tiempo real."])}
 # slice: align, title px, anchor ('top' = cap top of the first line, 'mid' = middle of cap top..last baseline),
 #        anchor y, en gap last title baseline -> first subtitle baseline, (min cap top, max last baseline)
@@ -105,7 +117,8 @@ with sync_playwright() as p:
 img.save(f'pano-{L}-final.png'); img.resize((img.width//4,img.height//4),Image.LANCZOS).save(f'pano-{L}-final-small.png')
 if sys.argv[1:]==['save']:   # into the ASC upload folder of that store localization
     FOLDER={'en':'en-US English (U.S.)','de':'de German','fr':'fr French','es-ES':'es-ES Spanish (Spain)',
-            'es-MX':'es-MX Spanish (Mexico)','pt-BR':'pt-BR Portuguese (Brazil)'}
+            'es-MX':'es-MX Spanish (Mexico)','pt-BR':'pt-BR Portuguese (Brazil)',
+            'it':'it Italian','pt-PT':'pt-PT Portuguese (Portugal)'}
     D=f"/Users/test/Project/alarm/artifacts/app-store-screenshots/by-country/{FOLDER[L]}/"
     def store(path):   # never overwrite: earlier versions move to old/, the new one gets -v2, -v3...
         d,f=os.path.split(path); b_,e=os.path.splitext(f); od=os.path.join(d,'old')

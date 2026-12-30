@@ -5,3 +5,5 @@
 body.showsafe #safe{display:block}
 .head .l{font-weight:800;letter-spacing:-.045em;line-height:1.04;white-space:nowrap;text-align:center}
 html[lang=ja] .head .l{font-family:"Hiragino Sans",-apple-system,sans-serif;font-weight:700;letter-spacing:.02em}
+html[lang=ko] .head .l{font-family:"Apple SD Gothic Neo",-apple-system,sans-serif;font-weight:700;letter-spacing:0}
+html[lang=zh-Hant] .head .l{font-family:"PingFang TC",-apple-system,sans-serif;font-weight:600;letter-spacing:.02em}

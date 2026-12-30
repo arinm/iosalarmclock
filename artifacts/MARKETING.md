@@ -76,18 +76,21 @@ inset is 74%.
 3. **6.5" slot.** `./to-65-inch.sh ~/Downloads/Slice*.png` resamples them to
    1284×2778 into `artifacts/6.5-inch/`. It never stretches the image.
 
-4. **iPhone Duo slot and other languages.** `motion/duo/duo.py` builds simple
-   frames (caption on top, the real capture in a phone frame, the store colours)
-   from the captures: `iphone-17-pro-max-v2` for en, `iphone-17-pro-max-ja`
-   (Japanese UI, since 1.0.3) for ja:
+4. **iPhone Duo slot.** `motion/duo/duo.py` builds 4 simple frames (caption on top, the real
+   capture in a phone frame, the store colours) from the captures named in its `SRC` table
+   (en `-v3`, it `-it-v2`, pt-PT `-pt-PT-v4`, es-ES `-es`, the others their plain names; Dec 2026). `--lang`
+   takes the store page code; en-GB, en-AU, en-CA use the en frames and fr-CA the fr ones:
    ```sh
-   python3 artifacts/motion/duo/duo.py --lang en --size duo   # 1398x2034 -> app-store-screenshots/iphone-duo/en
-   python3 artifacts/motion/duo/duo.py --lang ja --size 69    # 1320x2868 -> app-store-screenshots/iphone-69/ja
-   python3 artifacts/motion/duo/duo.py --lang ja --only 2     # re-render one frame (as -vN)
+   cd artifacts/motion/duo
+   python3 duo.py --lang it                 # 1398x2034 -> by-country/it .../iphone-duo-1398x2034/
+   python3 duo.py --lang ja --size 69       # 1320x2868 -> app-store-screenshots/iphone-69/ja
+   python3 duo.py --lang it --only 2        # re-render one frame
    ```
-   The captions live in the script's `FRAMES` table. The ja texts and the full ja
-   listing are in `app-store-listing-ja.md`. The Settings capture is left out on
-   purpose, because it shows "Alarms (AlarmKit) Off".
+   Done for all 15 store pages (in the store draft since 29 Dec 2026). A new render becomes `-v2`, `-v3`…, the earlier one moves to `old/`:
+   the folder itself holds exactly the 4 images that go up. Look at every frame after a render: an
+   empty phone means the capture was missing, and a caption that wraps badly needs its own `<br>`.
+   The captions live in the script's `FRAMES` table. The Settings capture is left out on purpose,
+   because it shows "Alarms (AlarmKit) Off".
 
 5. **Japanese copy of the designed Slices (since 1.0.3).** `motion/ja-slices/` rebuilds the
    8 English Figma Slices (the live en set, from `~/Downloads/500+ App store screenshot
@@ -117,6 +120,27 @@ inset is 74%.
    first). `latin_text.py save` writes the upload set into `by-country/<lang ...>/` (1206x2622,
    numbered 1,2,3,7,8,4,6,5) and the 1290x2796 copies into its `1290x2796/`. It never
    overwrites: the earlier version moves to `old/` and the new one gets -v2, -v3…
+
+7. **Korean and Traditional Chinese Slices (1.0.7).** Same folder and order as 6, with
+   `cjk_text.py` in place of `latin_text.py`.
+
+**Putting it in App Store Connect (since 29 Dec 2026).** `scripts/appstore/listing.py` compares the
+15 listing files and the upload folders with the draft version; `--apply` saves a backup, writes only
+what differs and reads everything back. It never submits and never touches the live version. Images
+already in a set stay unless the set is named: `--replace en-US:APP_IPHONE_61` swaps the old ones for
+ours, `--drop en-US:APP_IPHONE_65` deletes a whole set; both first save the images to
+`artifacts/asc-backup/`. When Apple answers with a 500 halfway, run it again: it continues from what is
+there (name a half-filled set with `--replace`).
+
+`scripts/appstore/headers.py` does the same for the header banners (`header-mark-*.png` of each upload folder):
+dry by default, `--apply` puts a banner on every draft page that has none. A file already in the app's Asset
+Library is reused, so the English pages share the approved en-US image and fr-CA the fr one. A new image is
+reviewed together with the version it sits on; it needs no submission of its own. A page that already has a
+different header is only reported, never replaced.
+
+`scripts/appstore/submit.py <build>` attaches an uploaded build to the draft and sends the version to App Review.
+Dry by default, `--apply` submits. It refuses a build that lacks one of the app's languages (made from the wrong
+folder), a draft that differs from the files, or a second open submission. A new app language goes in its `LANGUAGES`.
 
 **Upload folders (since 16 Nov 2026).** `app-store-screenshots/by-country/<code> <ASC language>/`
 (e.g. `es-MX Spanish (Mexico)`) holds exactly what goes into App Store Connect for that
@@ -241,6 +265,26 @@ Posting captions:
 
 Hashtags: `#iphone #alarmclock #iosapps #productivity #morningroutine`
 
+### Posting kit (socialAI, Dec 2026)
+
+`python3 reels/social_kit.py` builds `~/Documents/SocialContent/punctual/posts/<id>/` for
+reels 01–07 (+ 07 JA): `<id>-9x16.mp4` (APFS clone of the upload file), `<id>-cover.png`
+(a settled frame from the master) and `captions.md`. The captions per network
+(Instagram, Facebook, TikTok, X) live in the script's `POSTS` table. It refuses to
+overwrite an existing post folder.
+
+- socialAI imports only `## Instagram`, `## Facebook`, `## TikTok`. TikTok must stay the
+  last section, because its text runs to the end of the file. X and the Facebook comment
+  sit above them and are posted by hand.
+- socialAI caps media at 25 MiB. Reel 01-v2 is 30 MB, so the kit uses
+  `out/01-showreel-916-v2-social.mp4` (2-pass, 12.4 Mbps, same SSIM as v2).
+- Frame 0 of 01, 02 and 06 is empty and 04/05 are still animating at 1 s: always check
+  the covers on a contact sheet.
+- Campaign links: `ct=social-ig|social-fb|social-tt|social-x`. The `pt=` provider ID
+  comes from the ASC campaign link generator; it is not in the repo. Imported captions
+  carry no link (IG/TikTok: link in bio; FB: first comment; X: reply).
+- The kit's `README.md` holds the posting order and the import steps.
+
 ### App Store header and search-results banners (since iOS 27, Oct 2026)
 
 Sources live in `artifacts/motion/banners/`: `header.html`, `search.html`, plus
@@ -281,6 +325,12 @@ Since 1.0.5 (16 Nov 2026) `TAG` also has de, fr, es and pt-BR, rendered with
 localization goes into its `app-store-screenshots/by-country/` folder (the one it replaces
 moves to `old/` there). At 52px the de and fr first lines run past the safe box, so
 `header-mark.html` sets 48px for de and 46px for fr (`html[lang=de] #head .l`).
+
+Since 1.0.7 (24 Dec 2026) `TAG` also has it, pt-PT, ko and zh-Hant (ko and zh-Hant at 48px like
+ja, with their own fonts in `common.css`). The slices of it and pt-PT come from `latin_text.py`,
+those of ko and zh-Hant from `cjk_text.py` (same working folder and `save` rule). en-GB, en-AU,
+en-CA reuse the en-US frames and fr-CA the fr ones. The captures were taken in dark appearance,
+after answering the AlarmKit alert, or it covers the first frame.
 
 | Slot | Size | Template safe box (centred) |
 |---|---|---|

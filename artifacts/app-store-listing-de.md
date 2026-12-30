@@ -44,7 +44,7 @@ IMMER WISSEN, WANN ER KLINGELT
 Jeder Wecker zeigt einen Live-Countdown – „Klingelt in 7 h 42 min“ –, der sich in Echtzeit aktualisiert, sogar während du noch die Uhrzeit einstellst. Kein Kopfrechnen mehr um Mitternacht.
 
 EINE VORWARNUNG, BEVOR ES KLINGELT
-Eine leise Mitteilung vor jedem Wecker, mit einer Schaltfläche zum Überspringen direkt darauf. Entscheide vom Kopfkissen aus, bevor das Klingeln beginnt.
+Eine Mitteilung vor jedem Wecker, mit einer Schaltfläche zum Überspringen direkt darauf. Entscheide vom Kopfkissen aus, bevor das Klingeln beginnt.
 
 KLINGELT IM STUMMMODUS UND BEI FOKUS
 Punctual basiert auf Apples AlarmKit und klingelt genau wie die integrierte Uhr-App – auch im Stummmodus und bei aktivem Fokus.
@@ -81,6 +81,14 @@ Support & FAQ: https://punctualalarm.com/support.html
 
 Fragen? contact@arinitsolutions.com · punctualalarm.com
 
+## What's New (v1.0.7)
+Punctual spricht jetzt auch Italienisch, Koreanisch, traditionelles Chinesisch und europäisches Portugiesisch. Die App richtet sich nach der Sprache deines iPhones. Lieber eine andere? Die kannst du jederzeit in den Einstellungen von Punctual auswählen.
+
+## What's New (confirmation, postponed)
+Den heutigen Wecker zu überspringen, braucht jetzt einen zweiten Blick. Bisher reichte ein verschlafener Tipp auf „Heute überspringen“ in der Vorwarnung oder auf dem Sperrbildschirm, und dein Wecker blieb an dem Morgen stumm.
+
+Jetzt fragt Punctual erst nach: Tippe auf „Ja, überspringen“ oder auf „Nein, behalten“, dann klingelt der Wecker wie geplant. Auf der Apple Watch genügt weiterhin ein einziger Tipp.
+
 ## What's New (v1.0.6) (391)
 • Der Countdown in den Widgets auf dem Home-Bildschirm und dem Sperrbildschirm läuft jetzt live, Minute für Minute, ohne dass du die App öffnen musst. Nach dem Klingeln zeigt das Widget von selbst den nächsten Wecker.
 • Das Widget auf dem Sperrbildschirm zeigt Uhrzeit, Bezeichnung und Countdown jeweils in einer eigenen Zeile, damit alles Platz hat.
@@ -89,6 +97,11 @@ Fragen? contact@arinitsolutions.com · punctualalarm.com
 ## What's New (v1.0.5) (243)
 • Punctual gibt es jetzt auch auf Deutsch.
 • Neu in Pro: der Wach-Check. 5 Minuten nachdem du auf „Stoppen“ tippst, fragt eine leise Mitteilung, ob du wach bist. Tippe auf „Ich bin wach“, sonst klingelt der Wecker 2 Minuten später noch einmal.
+
+## Links
+- Marketing URL: https://punctualalarm.com/
+- Support URL: https://punctualalarm.com/support.html
+- Privacy Policy URL: https://punctualalarm.com/privacy.html
 
 ## Screenshot captions (de)
 Keep the line breaks (each caption is drawn large).

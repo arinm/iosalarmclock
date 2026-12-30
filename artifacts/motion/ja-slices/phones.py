@@ -2,7 +2,7 @@ import numpy as np, cv2, json, os
 from PIL import Image
 R="/Users/test/Project/alarm/artifacts/app-store-screenshots/"
 L=os.environ.get('SLICE_LANG','ja')   # store language; es-ES uses the es captures
-CAP={'es-ES':'es'}.get(L,L)
+CAP={'es-ES':'es','en':'v3','it':'it-v2','pt-PT':'pt-PT-v2'}.get(L,L)   # en, it, pt-PT: captures of 29 Dec 2026 (1.0.7)
 M=json.load(open('matches.json'))
 pano=np.asarray(Image.open('pano-en.png').convert('RGB')).astype(np.float32)
 H_,W_=pano.shape[:2]

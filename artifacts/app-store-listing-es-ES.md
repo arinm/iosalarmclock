@@ -40,7 +40,7 @@ SIEMPRE SABRÁS CUÁNDO SUENA
 Cada alarma muestra una cuenta atrás en vivo (“Suena en 7h 42m”) que se actualiza en tiempo real, incluso mientras eliges la hora. Se acabó hacer cuentas a medianoche.
 
 UN AVISO PREVIO ANTES DE QUE SUENE
-Una notificación discreta antes de cada alarma, con un botón Omitir justo en ella. Decide desde la almohada, antes de que empiece a sonar.
+Una notificación antes de cada alarma, con un botón Omitir justo en ella. Decide desde la almohada, antes de que empiece a sonar.
 
 SUENA CON EL MODO SILENCIO Y LA CONCENTRACIÓN
 Creada con AlarmKit de Apple, Punctual suena igual que el Reloj integrado: incluso con el modo silencio y con la Concentración activados.
@@ -77,6 +77,14 @@ Ayuda y preguntas frecuentes: https://punctualalarm.com/support.html
 
 ¿Preguntas? contact@arinitsolutions.com · punctualalarm.com
 
+## What's New (v1.0.7)
+Punctual ahora también habla italiano, portugués de Portugal, coreano y chino tradicional. Sigue el idioma de tu iPhone, y puedes elegir otro cuando quieras en los Ajustes de Punctual.
+
+## What's New (confirmation, postponed)
+Omitir la alarma de hoy ahora requiere un segundo vistazo. Hasta ahora, bastaba un toque medio dormido en “Omitir hoy”, en el aviso previo o en la pantalla bloqueada, para quedarte sin alarma esa mañana.
+
+Ahora Punctual te pregunta antes: toca “Sí, omitirla”, o “No, mantenerla” y la alarma sonará como estaba previsto. En el Apple Watch sigue bastando un solo toque.
+
 ## What's New (v1.0.6)
 • La cuenta atrás de los widgets de la pantalla de inicio y la pantalla bloqueada ahora se actualiza en vivo, minuto a minuto, sin abrir la app. Cuando suena una alarma, el widget pasa solo a la siguiente.
 • En la pantalla bloqueada, el widget muestra la hora, la etiqueta y la cuenta atrás cada una en su línea, para que todo quepa.
@@ -85,6 +93,11 @@ Ayuda y preguntas frecuentes: https://punctualalarm.com/support.html
 ## What's New (v1.0.5)
 • Punctual ya está disponible en español.
 • Novedad en Pro: la confirmación de despertar. 5 minutos después de tocar Detener, una notificación discreta te pregunta si ya te levantaste. Toca “Ya me levanté” o la alarma suena una vez más 2 minutos después.
+
+## Links
+- Marketing URL: https://punctualalarm.com/
+- Support URL: https://punctualalarm.com/support.html
+- Privacy Policy URL: https://punctualalarm.com/privacy.html
 
 ## Screenshot captions (es)
 1. Omite hoy, / sin olvidar mañana

@@ -42,7 +42,7 @@ SACHEZ TOUJOURS QUAND ELLE SONNE
 Chaque alarme affiche un compte à rebours en direct – « Sonne dans 7 h 42 min » – mis à jour en temps réel, même pendant que vous choisissez l’heure. Fini le calcul mental.
 
 UNE PRÉ-ALERTE AVANT QU’ELLE SONNE
-Une notification discrète avant chaque alarme, avec un bouton Ignorer directement dessus. Décidez depuis votre oreiller.
+Une notification avant chaque alarme, avec un bouton Ignorer directement dessus. Décidez depuis votre oreiller.
 
 SONNE MÊME EN MODE SILENCIEUX ET AVEC UN MODE CONCENTRATION
 Conçu avec AlarmKit d’Apple, Punctual sonne exactement comme l’app Horloge intégrée – malgré le mode silencieux et les modes de concentration.
@@ -79,6 +79,14 @@ Assistance et FAQ : https://punctualalarm.com/support.html
 
 Une question ? contact@arinitsolutions.com · punctualalarm.com
 
+## What's New (v1.0.7)
+Punctual parle désormais aussi l’italien, le portugais du Portugal, le coréen et le chinois traditionnel. L’app suit la langue de votre iPhone, et vous pouvez en choisir une autre à tout moment dans les Réglages de Punctual.
+
+## What's New (confirmation, postponed)
+Ignorer l’alarme du jour demande maintenant une petite confirmation. Jusqu’ici, un toucher à moitié endormi sur « Ignorer aujourd’hui », dans la pré-alerte ou sur l’écran verrouillé, suffisait pour que l’alarme ne sonne pas.
+
+Désormais, Punctual vous pose d’abord la question : touchez « Oui, l’ignorer », ou « Non, la garder » et l’alarme sonnera comme prévu. Sur l’Apple Watch, un seul toucher suffit toujours.
+
 ## What's New (v1.0.6)
 • Le compte à rebours des widgets de l’écran d’accueil et de l’écran verrouillé se met maintenant à jour en direct, minute par minute, sans ouvrir l’app. Après la sonnerie, le widget passe tout seul à l’alarme suivante.
 • Sur l’écran verrouillé, le widget affiche l’heure, le libellé et le compte à rebours chacun sur sa ligne, pour que tout tienne.
@@ -87,6 +95,11 @@ Une question ? contact@arinitsolutions.com · punctualalarm.com
 ## What's New (v1.0.5)
 • Punctual est maintenant disponible en français.
 • Nouveau dans Pro : la vérification du réveil. 5 minutes après avoir touché Arrêter, une notification discrète demande si vous êtes debout. Touchez « Je suis debout », sinon l’alarme sonne encore une fois 2 minutes plus tard.
+
+## Links
+- Marketing URL: https://punctualalarm.com/
+- Support URL: https://punctualalarm.com/support.html
+- Privacy Policy URL: https://punctualalarm.com/privacy.html
 
 ## Screenshot captions (fr)
 Figma slices 1, 3-7 (slice 2 unchanged). Line breaks ( / ) kept.

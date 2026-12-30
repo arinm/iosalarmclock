@@ -46,7 +46,7 @@ SAIBA SEMPRE QUANDO TOCA
 Cada alarme mostra uma contagem regressiva ao vivo – “Toca em 7h 42m” – atualizada em tempo real, até enquanto você escolhe o horário. Chega de fazer conta de madrugada.
 
 UM ALERTA PRÉVIO ANTES DE TOCAR
-Uma notificação discreta antes de cada alarme, com um botão Pular na própria notificação. Decida do travesseiro, antes de o alarme começar a tocar.
+Uma notificação antes de cada alarme, com um botão Pular na própria notificação. Decida do travesseiro, antes de o alarme começar a tocar.
 
 TOCA NO MODO SILENCIOSO E COM FOCO ATIVADO
 Criado com o AlarmKit da Apple, o Punctual toca exatamente como o app Relógio nativo – no modo silencioso e com um Foco ativado.
@@ -83,6 +83,14 @@ Suporte e FAQ: https://punctualalarm.com/support.html
 
 Dúvidas? contact@arinitsolutions.com · punctualalarm.com
 
+## What's New (v1.0.7)
+O Punctual agora também fala italiano, português de Portugal, coreano e chinês tradicional. Ele segue o idioma do seu iPhone, e você pode escolher outro quando quiser nos Ajustes do Punctual.
+
+## What's New (confirmation, postponed)
+Pular o alarme de hoje agora pede uma confirmação. Até aqui, bastava um toque sonolento em “Pular hoje”, no alerta prévio ou na Tela Bloqueada, para o alarme da manhã ficar em silêncio.
+
+Agora o Punctual pergunta antes: toque em “Sim, pular”, ou em “Não, manter” e o alarme toca como planejado. No Apple Watch, continua sendo um único toque.
+
 ## What's New (v1.0.6)
 • A contagem regressiva dos widgets da Tela de Início e da Tela Bloqueada agora se atualiza ao vivo, minuto a minuto, sem abrir o app. Depois que um alarme toca, o widget passa sozinho para o próximo.
 • Na Tela Bloqueada, o widget mostra a hora, a etiqueta e a contagem regressiva cada uma em sua linha, para que tudo caiba.
@@ -91,6 +99,11 @@ Dúvidas? contact@arinitsolutions.com · punctualalarm.com
 ## What's New (v1.0.5)
 • O Punctual agora está disponível em português do Brasil.
 • Novo no Pro: a verificação “Já acordou?”. 5 minutos depois de você tocar em Parar, uma notificação discreta pergunta se você já acordou. Toque em “Acordei” ou o alarme toca mais uma vez, 2 minutos depois.
+
+## Links
+- Marketing URL: https://punctualalarm.com/
+- Support URL: https://punctualalarm.com/support.html
+- Privacy Policy URL: https://punctualalarm.com/privacy.html
 
 ## Screenshot captions (pt-BR)
 Slice 1: "Pule hoje,

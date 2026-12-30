@@ -20,5 +20,9 @@ const TAG={
   de:['<span class="s">Heute</span> überspringen, bevor er klingelt.','<span class="a">Morgen</span> klingelt er wie gewohnt.'],
   fr:['Ignorez <span class="s">aujourd’hui</span> avant qu’elle sonne.','<span class="a">Demain</span>, elle sonnera comme prévu.'],
   es:['Omite <span class="s">hoy</span> antes de que suene.','<span class="a">Mañana</span> sonará como siempre.'],
-  'pt-BR':['Pule <span class="s">hoje</span> antes de tocar.','<span class="a">Amanhã</span> toca como sempre.']
+  'pt-BR':['Pule <span class="s">hoje</span> antes de tocar.','<span class="a">Amanhã</span> toca como sempre.'],
+  it:['Salta <span class="s">oggi</span> prima che suoni.','<span class="a">Domani</span> suona come sempre.'],
+  'pt-PT':['Ignore <span class="s">hoje</span> antes de tocar.','<span class="a">Amanhã</span> toca na mesma.'],
+  ko:['<span class="s">오늘</span>은 울리기 전에 건너뛰고','<span class="a">내일</span>은 평소처럼 울려요'],
+  'zh-Hant':['響鈴前就能略過<span class="s">今天</span>','<span class="a">明天</span>照常響鈴']
 }[LANG];
