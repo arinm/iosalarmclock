@@ -24,7 +24,13 @@ a{display:inline-block;background:#FFA885;color:#1F0E06;font-weight:700;padding:
 <img src="/assets/icon-180.png" alt="Punctual app icon">
 <h1>This page must have hit snooze.</h1>
 <p>The page you're looking for doesn't exist.</p>
-<a href="/">Back to Punctual</a>
+<a id="back" href="/">Back to Punctual</a>
+<script>
+/* same file for every language: the folder in the address tells which one */
+(function(){var d={"de":["de","Diese Seite hat wohl auf Schlummern gedrückt.","Die Seite, die du suchst, gibt es nicht.","Zurück zu Punctual"],"es":["es-419","Parece que esta página se quedó dormida.","La página que buscas no existe.","Volver a Punctual"],"es-es":["es-ES","A esta página se le han pegado las sábanas.","La página que buscas no existe.","Volver a Punctual"],"fr":["fr","Cette page a dû appuyer sur « Rappel ».","La page que vous cherchez n’existe pas.","Retour à Punctual"],"it":["it","Questa pagina deve aver premuto «Posticipa».","La pagina che cerchi non esiste.","Torna a Punctual"],"ja":["ja","このページは二度寝中のようです。","お探しのページは存在しません。","Punctualに戻る"],"ko":["ko","이 페이지는 ‘다시 알림’을 누르고 잠들었나 봐요.","찾으시는 페이지가 없어요.","Punctual로 돌아가기"],"pt-br":["pt-BR","Esta página deve ter apertado “soneca”.","A página que você procura não existe.","Voltar ao Punctual"],"pt-pt":["pt-PT","Esta página deve ter carregado em «adiar».","A página que procura não existe.","Voltar ao Punctual"],"zh-hant":["zh-Hant","這一頁大概按了「稍後提醒」。","找不到你要的頁面。","回到Punctual"]},k=location.pathname.split("/")[1],s=d[k];if(!s)return;
+document.documentElement.lang=s[0];document.querySelector("h1").textContent=s[1];document.querySelector("p").textContent=s[2];
+var b=document.getElementById("back");b.textContent=s[3];b.href="/"+k+"/";document.title=s[1]+" - Punctual"})();
+</script>
 </div>
 </body>
 </html>

@@ -5,7 +5,7 @@
 > countdown to the next ring, heads-up notification before the alarm, and Skip
 > Today (skip one day, alarm stays armed for tomorrow). Pro ($1.99/mo, $9.99/yr,
 > $19.99 lifetime) adds vacation pause, custom heads-ups, alarm groups, calendar
-> auto-skip, themes, icons, custom heads-up sounds. No data collection.
+> auto-skip, an "Are you up?" check, themes, icons, your own sounds. No data collection.
 
 Download: https://apps.apple.com/app/id6783932992
 
@@ -15,3 +15,15 @@ Download: https://apps.apple.com/app/id6783932992
 - [Support](https://punctualalarm.com/support.html): troubleshooting
 - [Privacy](https://punctualalarm.com/privacy.html): no-data-collection policy
 - [Terms](https://punctualalarm.com/terms.html): subscription & purchase terms
+
+## Other languages
+- [Deutsch (Deutschland)](https://punctualalarm.com/de/): [iPhone-Wecker nur für einen Tag ausschalten: so geht’s](https://punctualalarm.com/de/iphone-wecker-einen-tag-ausschalten.html)
+- [Español (México y Latinoamérica)](https://punctualalarm.com/es/): [Cómo desactivar una alarma solo por un día en el iPhone](https://punctualalarm.com/es/desactivar-alarma-por-un-dia-iphone.html)
+- [Español (España)](https://punctualalarm.com/es-es/): [Cómo quitar una alarma solo un día en el iPhone](https://punctualalarm.com/es-es/quitar-alarma-un-solo-dia-iphone.html)
+- [Français (France et Canada)](https://punctualalarm.com/fr/): [Comment désactiver une alarme iPhone pour un seul jour](https://punctualalarm.com/fr/desactiver-alarme-iphone-un-seul-jour.html)
+- [Italiano (Italia)](https://punctualalarm.com/it/): [Come saltare la sveglia per un solo giorno su iPhone](https://punctualalarm.com/it/saltare-sveglia-iphone-per-un-giorno.html)
+- [日本語 (日本)](https://punctualalarm.com/ja/): [iPhoneのアラームを1日だけスキップする方法](https://punctualalarm.com/ja/skip-an-alarm-for-one-day.html)
+- [한국어 (대한민국)](https://punctualalarm.com/ko/): [아이폰 알람 하루만 끄는 방법](https://punctualalarm.com/ko/skip-an-alarm-for-one-day.html)
+- [Português (Brasil)](https://punctualalarm.com/pt-br/): [Como pular o alarme do iPhone por um dia só](https://punctualalarm.com/pt-br/como-pular-alarme-do-iphone-um-dia.html)
+- [Português (Portugal)](https://punctualalarm.com/pt-pt/): [Como desativar o alarme do iPhone só por um dia](https://punctualalarm.com/pt-pt/desativar-alarme-iphone-so-um-dia.html)
+- [繁體中文 (台灣與香港)](https://punctualalarm.com/zh-hant/): [iPhone鬧鐘如何只略過一天](https://punctualalarm.com/zh-hant/skip-an-alarm-for-one-day.html)
